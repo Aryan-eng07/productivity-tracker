@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Zenith Tracker",
+  "version": "1.0",
+  "description": "Tracks your browsing time for productivity insights.",
+  "permissions": ["tabs", "storage", "alarms"],
+  "host_permissions": [
+    "http://localhost:5000/*" 
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon128.png"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}
